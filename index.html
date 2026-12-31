@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tempo: a continuously accelerating, taste-matched running playlist project.">
+  <title>Tempo — Playlist Project</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background:#101114; color:#f4f4f5; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.55; }
+    h1 { font-size: clamp(2.2rem, 8vw, 4rem); margin-bottom: .2em; letter-spacing:-.04em; }
+    h2 { margin-top:2rem; }
+    .sub { color:#b7b8c0; }
+    .panel { border:1px solid #383a43; border-radius:16px; padding:18px; margin:18px 0; background:#191b21; }
+    code { color:#b9d8ff; overflow-wrap:anywhere; }
+    a { color:#9bc6ff; }
+    .status { display:inline-block; border-radius:99px; padding:3px 10px; background:#263c31; color:#a9e8bf; font-size:.85rem; }
+    footer { color:#9698a2; margin-top:3rem; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Tempo</h1>
+  <p class="sub">A continuously accelerating running playlist, built around familiar music and a precise tempo progression.</p>
+  <p><span class="status">Project scaffold online</span></p>
+  <section class="panel">
+    <h2>Tempo rule</h2>
+    <p>The first track is the baseline. Each following track's final BPM is 3.02% higher than the previous track's final BPM.</p>
+    <p><code>next_final_bpm = previous_final_bpm × 1.02 × 1.01</code></p>
+  </section>
+  <h2>Playlist exports</h2>
+  <p>The validated playlist exports will appear here once track identities, BPM data, speed suitability, and the 90-minute adjusted runtime have been checked.</p>
+  <ul>
+    <li><a href="./README.md">Project specification</a></li>
+    <li><a href="./tempo.csv">Tempo calculation sheet (when published)</a></li>
+    <li><a href="./playlist.m3u8">M3U8 playlist (when published)</a></li>
+    <li><a href="./playlist.xspf">XSPF playlist (when published)</a></li>
+  </ul>
+  <footer>Tempo is a playlist-planning project. Importing a playlist does not apply playback-speed changes in Spotify.</footer>
+</body>
+</html>
